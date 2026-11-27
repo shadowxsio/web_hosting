@@ -6,14 +6,14 @@
 profile:
   name: "Mickaël Gauvrit"
   title:
-    fr: "Senior Cloud Engineer GCP | DevOps & SRE"
-    en: "Senior Cloud Platform Engineer (GCP) | DevOps & SRE"
+    fr: "Senior Cloud Platform Engineer & Architecte (GCP) | DevOps & SRE"
+    en: "Senior Cloud Platform Engineer & Architect (GCP) | DevOps & SRE"
   subtitles:
     fr:
-      - "Certifié Google ACE"
+      - "Certifié Google Cloud PCA & ACE"
       - "Résident permanent du Canada"
     en:
-      - "Google ACE Certified"
+      - "Google Cloud PCA & ACE Certified"
       - "Canadian Permanent Resident"
   phone: "438 788-8942"
   email: "mickael.gauvrit@outlook.com"
@@ -23,8 +23,8 @@ profile:
   linkedin: "linkedin.com/in/mickaël-gauvrit"
   github: "github.com/shadowxsio"
   summary:
-    fr: "Ingénieur Cloud & DevOps senior avec plus de 10 ans d'expérience en infrastructures IT, dont 6 ans spécialisé en Cloud (GCP, Alibaba Cloud) et Kubernetes. Expert en conception et administration de plateformes cloud à grande échelle : architecture réseau Hub & Spoke, sécurité (VPC-SC, IAM, CIS Benchmark), CI/CD (GitHub Actions, Jenkins, Concourse), IaC (Terraform, CDKTF, Ansible) et observabilité (Prometheus, Grafana, ELK). Expérience en environnements critiques : banque (Desjardins), santé publique (TousAntiCovid), agroalimentaire. Certifié Google Associate Cloud Engineer. Résident permanent du Canada."
-    en: "Senior Cloud & DevOps Engineer with 10+ years of IT infrastructure experience, including 6 years specializing in Cloud (GCP, Alibaba Cloud) and Kubernetes. Expert in designing and operating large-scale cloud platforms: Hub & Spoke network architecture, security (VPC-SC, IAM, CIS Benchmark), CI/CD (GitHub Actions, Jenkins, Concourse), IaC (Terraform, CDKTF, Ansible) and observability (Prometheus, Grafana, ELK). Proven track record in critical environments: banking (Desjardins), public health (TousAntiCovid), agrifood. Google Associate Cloud Engineer certified. Canadian Permanent Resident."
+    fr: "Platform Engineer et Architecte Cloud GCP senior avec plus de 10 ans d'expérience en infrastructures IT, dont 6 ans spécialisé en Cloud (GCP, Alibaba Cloud) et Kubernetes. Expert en conception, gouvernance et sécurisation de plateformes cloud à grande échelle (200+ projets GCP) : architecture réseau Hub & Spoke, sécurité Zero-Trust (VPC-SC, PAM, WIF, IAM, Wiz, CIS Benchmark), CI/CD (GitHub Actions, Jenkins, Concourse), IaC (Terraform, Terraform Cloud, CDKTF, Ansible) et observabilité (Prometheus, Grafana, ELK). Champion IA favorisant l'adoption de GitHub Copilot pour industrialiser l'ingénierie plateforme. Expérience en environnements critiques : banque (Desjardins), santé publique (TousAntiCovid), agroalimentaire. Certifié Google Professional Cloud Architect (PCA) et Associate Cloud Engineer (ACE). Résident permanent du Canada."
+    en: "Senior GCP Platform Engineer & Cloud Architect with 10+ years of IT infrastructure experience, including 6 years specializing in Cloud (GCP, Alibaba Cloud) and Kubernetes. Expert in designing, governing, and securing large-scale cloud platforms (200+ GCP projects): Hub & Spoke network architecture, Zero-Trust security (VPC-SC, PAM, WIF, IAM, Wiz, CIS Benchmark), CI/CD (GitHub Actions, Jenkins, Concourse), IaC (Terraform, Terraform Cloud, CDKTF, Ansible), and observability (Prometheus, Grafana, ELK). AI Champion driving GitHub Copilot adoption to industrialize platform engineering. Proven track record in critical environments: banking (Desjardins), public health (TousAntiCovid), agrifood. Google Professional Cloud Architect (PCA) and Associate Cloud Engineer (ACE) certified. Canadian Permanent Resident."
 
 skills:
   - category:
@@ -56,11 +56,11 @@ skills:
   - category:
       fr: "Monitoring & Observabilité"
       en: "Monitoring & Observability"
-    items: ["Prometheus", "Grafana", "Alertmanager", "ELK", "Tempo", "WIZ"]
+    items: ["Prometheus", "Grafana", "Alertmanager", "ELK", "Tempo", "Wiz"]
   - category:
       fr: "Sécurité Cloud"
       en: "Cloud Security"
-    items: ["VPC-SC", "IAM", "Org Policies", "CIS Benchmark", "Shared VPC", "Interconnect"]
+    items: ["VPC-SC", "PAM", "WIF", "IAM", "Org Policies", "Wiz", "CIS Benchmark", "Shared VPC", "Interconnect"]
   - category:
       fr: "Scripting"
       en: "Scripting"
@@ -71,20 +71,22 @@ skills:
       - "Groovy"
       - "Python"
   - category:
-      fr: "Méthodologie"
-      en: "Methodology"
+      fr: "Méthodologie & IA"
+      en: "Methodology & AI"
     items:
       - "Agile/Scrum"
       - "GitOps"
       - "FinOps"
       - "SLO/SLA"
+      - fr: "GitHub Copilot (Champion IA)"
+        en: "GitHub Copilot (AI Champion)"
       - fr: "Astreintes 24/7"
         en: "On-call 24/7"
 
 experiences:
   - role:
-      fr: "Spécialiste Plateforme Google Cloud"
-      en: "Google Cloud Platform Specialist"
+      fr: "Platform Engineer / Architecte Plateforme Google Cloud"
+      en: "Google Cloud Platform Engineer / Platform Architect"
     company: "Desjardins"
     period:
       fr: "Juin 2024 – Présent"
@@ -93,19 +95,19 @@ experiences:
       fr: "Montréal, QC (Hybride)"
       en: "Montreal, QC (Hybrid)"
     bullets:
-      - fr: "Architecture GCP : Administration de l'organisation GCP (nombreux projets actifs, multiples équipes). Gestion centralisée des Org Policies, IAM, activation des APIs clients. Conception de Landing Zones conformes aux exigences bancaires."
-        en: "GCP Architecture: Management of the GCP organization (many active projects, multiple teams). Centralized Org Policies, IAM and client API activation. Design of Landing Zones compliant with banking requirements."
-      - fr: "Réseau & Sécurité : Architecture Hub & Spoke avec Interconnect (plusieurs VPCs). Mise en place VPC-SC (périmètres de sécurité), Shared VPC, Serverless VPC Access. Suivi conformité CIS Benchmark. Sécurité réseau Zero-Trust."
-        en: "Network & Security: Hub & Spoke architecture with Interconnect (multiple VPCs). VPC-SC perimeters, Shared VPC, Serverless VPC Access. CIS Benchmark compliance tracking. Zero-Trust network security."
-      - fr: "CI/CD : Pilotage de la migration des pipelines Concourse → GitHub Actions. Standardisation des workflows de déploiement, Gitflow branching strategy, intégration des tests automatisés et validations pré-déploiement."
-        en: "CI/CD: Led the migration of Concourse pipelines to GitHub Actions. Standardized deployment workflows, Gitflow branching strategy, automated test integration and pre-deployment validations."
-      - fr: "IaC : Terraform (gestion de nombreuses ressources), configuration via tfvars et YAML. Modules CDKTF pour l'abstraction. Terraform Cloud pour gestion d'état, collaboration et gouvernance modulaire."
-        en: "IaC: Terraform (many resources managed), configuration via tfvars and YAML. CDKTF modules for abstraction. Terraform Cloud for state management, collaboration and modular governance."
-      - fr: "Observabilité : Dashboards Cloud Monitoring/Logging, alerting personnalisé, suivi SLO/SLA. Intégration WIZ pour la posture de sécurité cloud."
-        en: "Observability: Cloud Monitoring/Logging dashboards, custom alerting, SLO/SLA tracking. WIZ integration for cloud security posture."
-      - fr: "Opérations : Méthodologie Agile (Sprints 2 semaines), astreintes 24/7, stabilisation et amélioration continue de la production."
-        en: "Operations: Agile methodology (2-week sprints), 24/7 on-call, production stabilization and continuous improvement."
-    env: "GCP (VPC-SC, Cloud Run, GKE, IAM, Interconnect, LB, GCS, Cloud Monitoring), Terraform, Terraform Cloud, CDKTF, GitHub Actions, Concourse, WIZ, Jira"
+      - fr: "Architecture & Gouvernance Plateforme : Conception et gouvernance de la plateforme GCP de l'organisation (200+ projets actifs, multiples équipes). Définition des Landing Zones conformes aux exigences bancaires et gestion centralisée des Org Policies, de l'IAM et de l'activation des APIs pour permettre aux équipes clientes de déployer dans un cadre sécurisé."
+        en: "Platform Architecture & Governance: Architected and governed the organization's GCP platform (200+ active projects across multiple teams). Designed banking-compliant Landing Zones and centralized Org Policies, IAM, and API enablement to let client teams deploy safely at scale."
+      - fr: "IaC & Migration Zero-Incident : Pilotage et migration sans incident de 155 projets d'une organisation en Shadow IT vers notre organisation GCP. Migration des pipelines vers Terraform Cloud pour y stocker le state Terraform. Standardisation et amélioration continue de l'infrastructure via Terraform (tfvars, YAML) et modules d'abstraction CDKTF pour accélérer le provisioning."
+        en: "IaC & Zero-Incident Migration: Led the zero-incident migration of 155 projects from a Shadow IT organization into the corporate GCP organization. Migrated pipelines to Terraform Cloud for remote Terraform state storage. Standardized and continuously improved infrastructure via Terraform (tfvars, YAML) and CDKTF abstraction modules to accelerate provisioning."
+      - fr: "Sécurité Zero-Trust & PAM : Maintien d'une architecture réseau Hub & Spoke avec Interconnect (multi-VPC), périmètres VPC-SC, Shared VPC et filtrage réseau. Déploiement du PAM avec approbation manuelle (gatekeeping) sur les comptes de service plateforme et mise en place de Workload Identity Federation (WIF) entre les pipelines GitHub et GCP, supprimant totalement les clés statiques tout en accélérant et sécurisant les déploiements."
+        en: "Zero-Trust Security & PAM: Maintained a Hub & Spoke network architecture with Interconnect (multi-VPC), VPC-SC perimeters, Shared VPC, and network filtering. Deployed PAM with manual approval governance on platform service accounts and implemented Workload Identity Federation (WIF) between GitHub pipelines and GCP, eliminating static keys while accelerating and hardening deployments."
+      - fr: "Posture de Sécurité : Intégration de Wiz pour le benchmarking continu (CIS Benchmark), la remédiation proactive des findings et la définition de rôles personnalisés alignés sur les règles Desjardins."
+        en: "Security Posture: Integrated Wiz for continuous security benchmarking (CIS Benchmark), proactive finding remediation, and custom roles aligned with Desjardins policies."
+      - fr: "Modernisation CI/CD : Pilotage et migration des pipelines Concourse vers GitHub Actions. Définition des standards de déploiement (Gitflow, tests automatisés, validations pré-déploiement) pour fiabiliser et uniformiser les livraisons plateforme."
+        en: "CI/CD Modernization: Led the migration of Concourse pipelines to GitHub Actions. Defined deployment standards (Gitflow, automated testing, pre-deployment gates) to standardize and harden platform delivery."
+      - fr: "IA & Opérations : Rôle de Champion IA au sein de la banque : identification de cas d'usage concrets et adoption de GitHub Copilot (création de tâches/stories, génération de PR et de skills, refonte continue du code Terraform et CI/CD). Fonctionnement Agile (Sprints de 2 semaines), astreintes 24/7 et amélioration continue de la stabilité en production."
+        en: "AI & Operations: Acted as an AI Champion within the bank, identifying high-value use cases and leveraging GitHub Copilot (story tasks, PR and skill generation, continuous Terraform and CI/CD refactoring). Operated in 2-week Agile sprints with 24/7 on-call to continuously improve production stability."
+    env: "GCP (VPC-SC, PAM, WIF, Cloud Run, GKE, IAM, Org Policies, Interconnect, LB, GCS), Terraform, Terraform Cloud, CDKTF, GitHub Actions, Concourse, Wiz, GitHub Copilot, Jira"
 
   - role: "DevOps Engineer"
     company:
@@ -230,6 +232,9 @@ experiences:
     env: "Windows XP/7, Linux RedHat, CA IT Client Manager, McAfee, VoIP, Active Directory"
 
 certifications:
+  - title: "Google Professional Cloud Architect (PCA)"
+    issuer: "Google Cloud"
+    period: "2026 – 2028"
   - title: "Google Associate Cloud Engineer (ACE)"
     issuer: "Google Cloud"
     period: "2025 – 2028"
