@@ -317,10 +317,7 @@
         "fr": "DevOps Engineer",
         "en": "DevOps Engineer"
       },
-      "company": {
-        "fr": "Klanik (client : Kimoby)",
-        "en": "Klanik (client: Kimoby)"
-      },
+      "company": "Klanik",
       "period": {
         "fr": "Oct 2023 – Mars 2024",
         "en": "Oct 2023 – Mar 2024"
@@ -434,10 +431,7 @@
         "fr": "Ingénieur Systèmes (Consultant)",
         "en": "Systems Engineer (Consultant)"
       },
-      "company": {
-        "fr": "Altran (mission chez Orange Business Services)",
-        "en": "Altran (assignment at Orange Business Services)"
-      },
+      "company": "Altran",
       "period": {
         "fr": "Sept 2018 – Juin 2020",
         "en": "Sep 2018 – Jun 2020"
@@ -501,10 +495,7 @@
         "fr": "Technicien Informatique de Proximité",
         "en": "IT Support Technician"
       },
-      "company": {
-        "fr": "Econocom (client Thalès)",
-        "en": "Econocom (Thales client)"
-      },
+      "company": "Econocom",
       "period": {
         "fr": "Nov 2014 – Fév 2017",
         "en": "Nov 2014 – Feb 2017"
